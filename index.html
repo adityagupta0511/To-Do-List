@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do App with Deadlines</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>To-Do List</h1>
+
+    <!-- Input Section -->
+    <div class="input-box">
+      <input type="text" class="task-input" placeholder="Enter a task" />
+      <input type="datetime-local" class="task-time-input" />
+      <button class="add-task">Add</button>
+    </div>
+
+    <!-- Filter Buttons -->
+    <div class="filters">
+      <button data-filter="all" class="filter-btn active">All</button>
+      <button data-filter="pending" class="filter-btn">Pending</button>
+      <button data-filter="done" class="filter-btn">Completed</button>
+    </div>
+
+    <!-- Task List -->
+    <ul class="task-list"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #74baffbb, rgba(0, 0, 0, 0.781));
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 20px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: #ffffffbe;
+  padding: 25px 30px;
+  width: 700px;
+  border-radius: 15px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  color: #2d3436;
+  margin-bottom: 20px;
+}
+
+/* Input section */
+.input-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-input,
+.task-time-input {
+  padding: 12px 10px;
+  font-size: 14px;
+  border: 1px solid #dcdde1;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.task-input {
+  flex: 2;
+}
+
+.task-time-input {
+  flex: 1.5;
+}
+
+.task-input:focus,
+.task-time-input:focus {
+  border-color: #0984e3;
+  box-shadow: 0 0 5px rgba(9, 132, 227, 0.3);
+}
+
+/* Add button */
+.add-task {
+  padding: 12px 18px;
+  background: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.add-task:hover {
+  background: rgb(144, 238, 144);
+}
+
+/* Filter buttons */
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  flex: 1;
+  margin: 0 5px;
+  padding: 8px 0;
+  border: none;
+  border-radius: 8px;
+  background: #dfe6e9;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: #0984e3;
+  color: white;
+}
+
+/* Task list */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  padding: 12px 15px;
+  background: #f1f2f6;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+li:hover {
+  background: #dfe6e9;
+}
+
+li.done {
+  text-decoration: line-through;
+  color: #636e72;
+  background: #b2bec3;
+}
+
+li.overdue {
+  background: rgba(128, 128, 128, 0.847);
+  color: white;
+}
+
+li.overdue .task-text {
+  font-weight: 600;
+  color: black;
+}
+
+li.overdue .task-deadline {
+  color: rgba(0, 0, 0, 0.789); /* soft yellow for visibility */
+}
+
+/* Deadline text */
+.task-deadline {
+  font-size: 13px;
+  margin-top: 5px;
+  color: #2d3436; /* dark for normal backgrounds */
+}
+
+/* Buttons inside task */
+.actions {
+  display: flex;
+  flex-direction: row; /* horizontal alignment */
+  gap: 8px;
+  align-items: center;
+}
+
+button.delete,
+button.edit {
+  border: none;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+button.edit {
+  background: #6c5ce7;
+  color: white;
+}
+
+button.edit:hover {
+  background: #a29bfe;
+}
+
+button.delete {
+  background: #d63031;
+  color: white;
+}
+
+button.delete:hover {
+  background: #ff7675;
+}
